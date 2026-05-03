@@ -1,0 +1,9 @@
+api/__pycache__
+api/tests
+api/uvicorn*.log
+api/%storage%
+.git
+node_modules
+*.bat
+requirements-dev.txt
+.env.example

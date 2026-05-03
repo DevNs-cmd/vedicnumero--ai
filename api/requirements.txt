@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[pbkdf2]
+python-multipart
+opencv-python-headless
+pillow
+numpy
+email-validator
